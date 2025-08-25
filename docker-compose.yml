@@ -1,0 +1,10 @@
+version: "3.9"
+services:
+  apache:
+    image: httpd:2.4
+    container_name: meu-site-apache
+    ports:
+      - "8080:80"   # Se preferir usar a porta 80, troque para "80:80"
+    volumes:
+      - ./website:/usr/local/apache2/htdocs
+    restart: unless-stopped

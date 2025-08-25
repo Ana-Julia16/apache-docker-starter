@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Meu Site no Apache + Docker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="container">
+    <h1>🚀 Hello, Docker + Apache!</h1>
+    <p>Esta página está rodando dentro de um container Apache via Docker Compose.</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>⏰ Interatividade com JavaScript</h2>
+      <p>Este botão mostra a hora atual quando você clica nele:</p>
+      <button id="btn-msg">Mostrar hora</button>
+      <p id="mensagem" class="mensagem" aria-live="polite"></p>
+    </section>
+
+    <section class="card">
+      <h2>📂 Estrutura do Projeto</h2>
+      <pre><code>.
+├── docker-compose.yml
+└── website/
+    ├── index.html
+    ├── style.css
+    └── script.js
+</code></pre>
+    </section>
+
+    <section class="card">
+      <h2>💡 Sobre este projeto</h2>
+      <p>
+        Esse é um projeto de exemplo feito para aprender a rodar uma aplicação web simples
+        dentro de um container Apache com Docker Compose.  
+        Ele pode ser expandido com HTML, CSS e JavaScript conforme a criatividade mandar 🚀
+      </p>
+    </section>
+  </main>
+
+  <footer class="container rodape">
+    <small>Feito com 💙 para realizar o desafio da DIO.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
